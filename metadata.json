@@ -1,0 +1,6 @@
+{
+  "name": "Government High School Rawat",
+  "description": "Result management, attendance tracking, and student performance dashboard for GHS Rawat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
